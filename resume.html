@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyank Santosh Iyer — Video Editor Resume</title>
+  <style>
+    :root {
+      --text: #18181b;
+      --muted: #52525b;
+      --accent: #1d4ed8;
+      --border: #e4e4e7;
+      --bg: #f4f4f5;
+      --paper: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    @page {
+      size: A4;
+      margin: 10mm 13mm;
+    }
+
+    body {
+      font-family: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.42;
+      padding: 20px 16px;
+    }
+
+    .toolbar {
+      max-width: 800px;
+      margin: 0 auto 12px;
+      background: #18181b;
+      color: #f4f4f5;
+      padding: 10px 16px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    .toolbar button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--paper);
+      padding: 30px 36px;
+      border-radius: 8px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    header {
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 10px;
+      margin-bottom: 13px;
+    }
+
+    h1 {
+      font-size: 25px;
+      letter-spacing: -0.02em;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .role {
+      font-size: 14px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      margin-top: 6px;
+      font-size: 12.2px;
+      color: var(--muted);
+    }
+
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    section {
+      margin-bottom: 12px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+    }
+
+    p {
+      font-size: 12.4px;
+      color: #27272a;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 18px;
+    }
+
+    .skill-group strong {
+      display: block;
+      font-size: 12.2px;
+      color: var(--text);
+    }
+
+    .skill-group span {
+      color: var(--muted);
+      font-size: 12px;
+      display: block;
+    }
+
+    .item {
+      margin-bottom: 9px;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .item-title {
+      font-weight: 700;
+      font-size: 13.2px;
+      color: var(--text);
+    }
+
+    .item-meta {
+      font-size: 11.5px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .item-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    ul {
+      padding-left: 16px;
+      font-size: 12.2px;
+      color: #27272a;
+    }
+
+    li {
+      margin-bottom: 3px;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .edu-line {
+      font-size: 12.2px;
+      margin-bottom: 4px;
+    }
+
+    .edu-line strong {
+      color: var(--text);
+    }
+
+    .edu-line span {
+      color: var(--muted);
+      display: block;
+      font-size: 11.8px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .page {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 0;
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar no-print">
+    <span><strong>Priyank Santosh Iyer</strong> — Honest Agency-Ready Resume</span>
+    <button onclick="window.print()">Save as PDF / Print</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Priyank Santosh Iyer</h1>
+      <div class="role">Video Editor — Instagram Reels, YouTube Shorts, Vlogs &amp; Clean Motion Edits</div>
+      <div class="contact">
+        <span>Kalyan, Mumbai Metropolitan Region</span>
+        <span>•</span>
+        <span>+91 9930751671</span>
+        <span>•</span>
+        <span>priyankiyer17@gmail.com</span>
+        <span>•</span>
+        <a href="https://www.linkedin.com/in/priyank-iyer-8437a9345/">LinkedIn</a>
+        <span>•</span>
+        <a href="https://github.com/Priyank315660">GitHub</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Entry-level video editor with an <strong>MSc in Information Technology (2026)</strong> and a background in UI design and frontend tech.
+        Focused on <strong>Instagram Reels, YouTube Shorts, personal &amp; short vlogs, and simple animations</strong>. Skilled at turning raw
+        footage into engaging, easy-to-watch edits with tight pacing, beat-matched music, clean captions, and clear voice audio.
+        Organized, quick to learn agency workflows, and reliable with revisions and deadlines.
+      </p>
+    </section>
+
+    <section>
+      <h2>Editing Skills &amp; Tools</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <strong>Editing &amp; Storytelling</strong>
+          <span>Tight jump cuts, cutting dead air, opening hooks for Reels, smooth vlog flow</span>
+        </div>
+        <div class="skill-group">
+          <strong>Captions, Text &amp; Simple Animation</strong>
+          <span>Clean subtitles inside 9:16 safe zones, animated titles, pop-up callouts &amp; graphics</span>
+        </div>
+        <div class="skill-group">
+          <strong>Audio &amp; Visual Polish</strong>
+          <span>Beat-synced cuts, keeping spoken voice clear over music, brightness &amp; basic color matching</span>
+        </div>
+        <div class="skill-group">
+          <strong>Apps &amp; Design Tools</strong>
+          <span>CapCut, VN, DaVinci Resolve, Canva, iMovie, InShot, Figma</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Editing Work &amp; Projects</h2>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Reels, Shorts &amp; Personal Video Editing (Independent Projects)</div>
+          <div class="item-meta">9:16 Vertical &amp; 16:9</div>
+        </div>
+        <ul>
+          <li><strong>Real Estate Promo Reel — Shivshakti Manokamana, Kalyan (50s, 9:16):</strong> Edited raw property tour clips into a fast-paced walkthrough with an opening hook, smooth voice-over-footage sections, clean price/location callouts, and clear voice audio.</li>
+          <li><strong>Fashion Outfit-Transition Reel (20s, 9:16):</strong> Built a beat-synced transition Reel featuring timed outfit reveals (drop-down &amp; mug-cover cuts), speed adjustments, and clean title overlays synced to the music drop.</li>
+          <li><strong>Personal Vlogs &amp; Short Vlogs:</strong> Turned casual raw footage into structured, watchable stories by removing slow pauses, mixing B-roll clips, and pairing cuts with background music.</li>
+          <li><strong>Animated Story Reels (2 x 46s, 9:16):</strong> Built vertical 2D animated story Reels (<em>Victor Sold the Eiffel Tower</em> &amp; <em>100 Feet Underwater</em>) with character/scene movement, pop-up label badges, and bold highlighted captions.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-head">
+          <div class="item-title">Background Experience &amp; Technical Projects</div>
+          <div class="item-meta">Design &amp; IT</div>
+        </div>
+        <ul>
+          <li><strong>UI Design &amp; Development Internships:</strong> Practiced screen layout and visual hierarchy in Figma from assigned briefs, and built a Chrome form-autofill extension using HTML, CSS, and JavaScript.</li>
+          <li><strong>Torch Vision (Green-Screen Web Experiment):</strong> Built a Python (OpenCV, PyTorch) and JavaScript experiment for real-time video background replacement in the browser.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>Education</h2>
+        <div class="edu-line">
+          <strong>MSc Information Technology (2026)</strong>
+          <span>S.K. Somaiya College • CGPA: 8.40</span>
+        </div>
+        <div class="edu-line">
+          <strong>BSc Information Technology (2024)</strong>
+          <span>B.K. Birla College • CGPA: 8.90</span>
+        </div>
+      </div>
+      <div>
+        <h2>Certifications &amp; Availability</h2>
+        <ul>
+          <li>Google UX Design Certificate</li>
+          <li>IBM Data Analyst &amp; Google Git/GitHub Certificates</li>
+          <li><strong>Availability:</strong> Part-Time, Freelance, or Entry-Level Agency Roles (Remote / Mumbai-Thane)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
